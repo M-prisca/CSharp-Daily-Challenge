@@ -5,10 +5,7 @@ public static class NumberStatistics
 {
     public static int? FindSecondLargest(int[] numbers)
     {
-        if (numbers == null)
-        {
-            throw new ArgumentNullException(nameof(numbers));
-        }
+      ArgumentNullException.ThrowIfNull(numbers);
 
         int? largest = null;
         int? secondLargest = null;
